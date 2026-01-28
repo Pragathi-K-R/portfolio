@@ -12,6 +12,7 @@ export function Navbar() {
     { name: "ABOUT", path: "/about" },
     { name: "PROJECTS", path: "/projects" },
     { name: "EXPERIENCE", path: "/experience" },
+    { name: "EDUCATION", path: "/education" },
     { name: "CONTACT", path: "/contact" },
   ];
 

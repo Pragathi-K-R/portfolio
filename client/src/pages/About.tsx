@@ -22,18 +22,18 @@ export default function About() {
             transition={{ delay: 0.2 }}
             className="relative group"
           >
-            <div className="absolute -inset-1 bg-gradient-to-r from-primary to-secondary rounded-lg blur opacity-25 group-hover:opacity-75 transition duration-1000 group-hover:duration-200"></div>
+            <div className="absolute -inset-1 bg-gradient-to-r from-primary via-accent to-secondary rounded-lg blur opacity-25 group-hover:opacity-75 transition duration-1000 group-hover:duration-200"></div>
             <div className="relative aspect-square rounded-lg overflow-hidden border border-white/10 bg-black">
               <img 
                 src="/assets/avatar-holo.png" 
                 alt="Profile" 
                 className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-60"></div>
+              <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-80"></div>
               
-              <div className="absolute bottom-4 left-4">
-                <h3 className="text-2xl font-orbitron text-white">ALEX_DEV</h3>
-                <p className="text-primary font-rajdhani">Level 24 Developer</p>
+              <div className="absolute bottom-6 left-6">
+                <h3 className="text-3xl font-orbitron text-white text-glow">ALEX_DEV</h3>
+                <p className="text-primary font-rajdhani font-bold tracking-widest text-lg">LEVEL_24_CREATIVE_ARCHITECT</p>
               </div>
             </div>
           </motion.div>

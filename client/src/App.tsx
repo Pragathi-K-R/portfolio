@@ -9,6 +9,7 @@ import Home from "@/pages/Home";
 import About from "@/pages/About";
 import Projects from "@/pages/Projects";
 import Experience from "@/pages/Experience";
+import Education from "@/pages/Education";
 import Contact from "@/pages/Contact";
 import NotFound from "@/pages/not-found";
 
@@ -19,6 +20,7 @@ function Router() {
       <Route path="/about" component={About} />
       <Route path="/projects" component={Projects} />
       <Route path="/experience" component={Experience} />
+      <Route path="/education" component={Education} />
       <Route path="/contact" component={Contact} />
       <Route component={NotFound} />
     </Switch>

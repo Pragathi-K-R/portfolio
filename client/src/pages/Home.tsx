@@ -49,13 +49,13 @@ export default function Home() {
 
             <div className="flex flex-col sm:flex-row gap-6">
               <Link href="/projects">
-                <Button size="lg" className="bg-primary text-black font-bold font-orbitron hover:bg-primary/80 hover:scale-105 transition-all duration-300 border-none">
+                <Button size="lg" className="bg-primary text-black font-bold font-orbitron hover:bg-primary/80 hover:scale-105 transition-all duration-300 border-none cursor-pointer">
                   VIEW_PROJECTS <ArrowRight className="ml-2 w-5 h-5" />
                 </Button>
               </Link>
               
               <Link href="/contact">
-                <Button variant="outline" size="lg" className="border-primary/50 text-primary hover:bg-primary/10 hover:text-glow font-orbitron">
+                <Button variant="outline" size="lg" className="border-primary/50 text-primary hover:bg-primary/10 hover:text-glow font-orbitron cursor-pointer">
                   CONTACT_ME
                 </Button>
               </Link>
