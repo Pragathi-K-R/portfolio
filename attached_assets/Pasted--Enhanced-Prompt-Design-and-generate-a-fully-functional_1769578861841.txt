@@ -1,0 +1,82 @@
+**Enhanced Prompt**
+
+Design and generate a fully functional, visually striking personal portfolio website using a modern, production-ready tech stack. The goal is to create a professional yet experimental portfolio that showcases personal information, skills, and projects with a unique rave-inspired aesthetic. The output should be suitable for direct development on vibe-coding platforms such as Cursor, Antigravity, or Replit.
+
+### Technical Requirements
+
+* **Frontend Framework:** React.js with Next.js (App Router preferred)
+* **Language:** TypeScript (strict typing enabled)
+* **Styling:** Modern CSS approach (Tailwind CSS or CSS Modules), optimized for performance and responsiveness
+* **Animations & Transitions:**
+
+  * Barba.js for smooth page transitions
+  * Three.js for immersive 3D or interactive visual elements (used selectively for performance)
+* **Backend:** Node.js (API routes or separate server as appropriate)
+* **Database:** MySQL (for contact form submissions, project data, or CMS-like content)
+* **Deployment:** Vercel (optimized for Next.js)
+* **Code Quality:** Modular, clean, well-documented, and scalable architecture
+
+### Design & UX Requirements
+
+* Create a **stunning, unique aesthetic** inspired by a **rave / neon color theme**
+* Use bold gradients, glowing accents, and high-contrast typography while maintaining readability
+* Ensure smooth animations, micro-interactions, and engaging transitions
+* Fully responsive design (desktop, tablet, and mobile)
+* Accessible UI (semantic HTML, proper contrast, keyboard navigation basics)
+
+### Required Website Sections
+
+1. **Landing / Home Page**
+
+   * Eye-catching hero section with animated or 3D elements
+   * Short personal tagline or introduction
+   * Call-to-action buttons (View Projects, Contact Me)
+
+2. **About Page**
+
+   * Personal introduction and background
+   * Career goals, interests, and highlights
+
+3. **Experience Page**
+
+   * Professional or internship experience
+   * Timeline or card-based layout with roles, companies, and responsibilities
+
+4. **Skills Section**
+
+   * Categorized technical and soft skills
+   * Visual indicators (progress bars, icons, or animated elements)
+
+5. **Projects Showcase**
+
+   * List of key projects with descriptions
+   * Tech stack used, screenshots, and live/demo or GitHub links
+   * Interactive hover or transition effects
+
+6. **Education Page**
+
+   * Academic background
+   * Institutions, degrees, duration, and notable achievements
+
+7. **Contact Page**
+
+   * Contact form connected to Node.js backend and MySQL database
+   * Basic validation and success/error feedback
+   * Optional social media or email links
+
+8. **Global Layout**
+
+   * Consistent **Header / Navigation Bar** with smooth transitions
+   * Persistent **Footer** with copyright, social links, and minimal branding
+
+### Additional Implementation Guidelines
+
+* Follow best practices for Next.js routing, data fetching, and SEO
+* Optimize performance (lazy loading, code splitting, minimal 3D overhead)
+* Ensure the project can be easily extended or customized
+* Structure the repository clearly (components, pages/app, styles, utils, backend)
+* Include brief setup instructions for running the project on Cursor, Antigravity, or Replit
+
+### Output Expectation
+
+Generate the complete project structure, key components, example code snippets, and implementation guidance that an AI or developer can directly use to build and deploy this portfolio website end-to-end.
