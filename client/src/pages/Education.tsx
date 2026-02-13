@@ -7,17 +7,10 @@ export default function Education() {
   const education = [
     {
       degree: "BACHELOR_OF_COMPUTER_SCIENCE",
-      school: "NEON_UNIVERSITY_OF_TECH",
-      period: "2015 - 2019",
+      school: "MAHARAJA_INSTITUTE_OF_TECH",
+      period: "2023 - 2027",
       achievements: ["Summa Cum Laude", "Head of AI Research Club", "1st Place Cyber-Hackathon"],
       color: "border-primary"
-    },
-    {
-      degree: "MASTER_OF_INTERACTION_DESIGN",
-      school: "VIRTUAL_DESIGN_INSTITUTE",
-      period: "2019 - 2020",
-      achievements: ["Top Design Award", "Published Research on VR Interfaces"],
-      color: "border-secondary"
     }
   ];
 
@@ -55,7 +48,7 @@ export default function Education() {
                     <h3 className="text-xl font-space text-gray-400 mb-6">
                       {edu.school}
                     </h3>
-                    
+
                     <div className="space-y-3">
                       <div className="flex items-center gap-2 text-primary font-orbitron text-sm">
                         <Award size={16} />

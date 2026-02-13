@@ -21,7 +21,7 @@ export function Navbar() {
       <div className="container mx-auto px-6 h-20 flex items-center justify-between">
         <Link href="/">
           <a className="text-2xl font-orbitron font-bold text-transparent bg-clip-text bg-gradient-to-r from-primary via-white to-secondary hover:text-shadow-glow transition-all">
-            NEON<span className="text-primary">.</span>DEV
+            PRAGATHI RAM<span className="text-primary">.</span>
           </a>
         </Link>
 

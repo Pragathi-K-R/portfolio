@@ -57,7 +57,7 @@ export default function Contact() {
                 name="name"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel className="font-rajdhani uppercase text-secondary">Codename</FormLabel>
+                    <FormLabel className="font-rajdhani uppercase text-secondary">name</FormLabel>
                     <FormControl>
                       <Input placeholder="Enter your name" {...field} className="bg-black/50 border-white/10 focus:border-secondary focus:ring-secondary/50 font-space" />
                     </FormControl>
@@ -70,7 +70,7 @@ export default function Contact() {
                 name="email"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel className="font-rajdhani uppercase text-secondary">Frequency (Email)</FormLabel>
+                    <FormLabel className="font-rajdhani uppercase text-secondary">email</FormLabel>
                     <FormControl>
                       <Input placeholder="Enter your email" {...field} className="bg-black/50 border-white/10 focus:border-secondary focus:ring-secondary/50 font-space" />
                     </FormControl>

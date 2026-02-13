@@ -10,7 +10,7 @@ export default function Home() {
   return (
     <div className="min-h-screen relative flex items-center justify-center overflow-hidden pt-20">
       <NeonScene />
-      
+
       <div className="container mx-auto px-6 relative z-10">
         <div className="max-w-4xl">
           <motion.div
@@ -21,14 +21,13 @@ export default function Home() {
             <h2 className="text-primary font-rajdhani font-bold tracking-widest text-xl mb-4">
               // SYSTEM.READY
             </h2>
-            
-            <h1 className="text-6xl md:text-8xl font-orbitron font-black mb-6 leading-tight">
-              BUILDING THE <br />
+
+            <h1 className="text-6xl md:text-8xl font-orbitron font-black mb-6 leading-tight flex flex-col">
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-gray-200 to-gray-500">
-                DIGITAL
-              </span> 
-              <span className="text-primary text-glow ml-4">
-                FUTURE
+                PRAGATHI
+              </span>
+              <span className="text-primary text-glow">
+                PORTFOLIO
               </span>
             </h1>
 
@@ -36,7 +35,7 @@ export default function Home() {
               I am a{' '}
               <span className="text-secondary font-bold">
                 <Typewriter
-                  words={['Creative Developer', 'UI/UX Designer', 'Tech Enthusiast', 'Cyberpunk']}
+                  words={['Tech Enthusiast']}
                   loop={0}
                   cursor
                   cursorStyle='_'
@@ -53,7 +52,7 @@ export default function Home() {
                   VIEW_PROJECTS <ArrowRight className="ml-2 w-5 h-5" />
                 </Button>
               </Link>
-              
+
               <Link href="/contact">
                 <Button variant="outline" size="lg" className="border-primary/50 text-primary hover:bg-primary/10 hover:text-glow font-orbitron cursor-pointer">
                   CONTACT_ME

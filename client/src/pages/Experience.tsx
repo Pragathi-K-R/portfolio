@@ -3,22 +3,10 @@ import { motion } from "framer-motion";
 export default function Experience() {
   const jobs = [
     {
-      role: "SENIOR FRONTEND ENGINEER",
-      company: "TECH_CORP_GLOBAL",
+      role: "Content Writing",
+      company: "BharatLinkr 2.0",
       period: "2023 - PRESENT",
-      desc: "Leading the UI/UX redesign of the flagship product. Implemented micro-frontends architecture."
-    },
-    {
-      role: "FULL STACK DEVELOPER",
-      company: "STARTUP_X",
-      period: "2021 - 2023",
-      desc: "Built MVP from scratch using React and Node.js. Scaled user base to 100k+."
-    },
-    {
-      role: "JUNIOR DEVELOPER",
-      company: "DIGITAL_AGENCY",
-      period: "2019 - 2021",
-      desc: "Developed responsive websites for various clients. Mastered CSS animations and GSAP."
+      desc: "Specialized in creating engaging content and managing digital presence for BharatLinkr 2.0."
     }
   ];
 
@@ -35,7 +23,7 @@ export default function Experience() {
 
         <div className="relative border-l-2 border-white/10 ml-4 md:ml-10 space-y-16">
           {jobs.map((job, index) => (
-            <motion.div 
+            <motion.div
               key={index}
               initial={{ x: -20, opacity: 0 }}
               animate={{ x: 0, opacity: 1 }}
@@ -44,7 +32,7 @@ export default function Experience() {
             >
               {/* Timeline Dot */}
               <div className="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-black border-2 border-accent shadow-[0_0_10px_rgba(0,255,255,0.5)]"></div>
-              
+
               <div className="bg-white/5 p-6 rounded-lg border border-white/5 hover:border-accent/50 transition-colors group">
                 <span className="font-rajdhani text-accent font-bold tracking-wider text-sm mb-2 block">
                   {job.period}
